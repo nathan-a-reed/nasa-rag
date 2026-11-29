@@ -1,8 +1,8 @@
 # nasa-rag
 
-Question answering over NASA documentation with Amazon Bedrock. The first version answers from a curated set of public NASA documents.
+Code review against NASA's published coding rules with Amazon Bedrock. The first version reviews C code against a curated set of public NASA documents and cites the rule behind each finding.
 
-**Status:** planning. Application code is added in upcoming changes.
+**Status:** planning. The proposed design is in [docs/design.md](docs/design.md), with decisions in [docs/adr/](docs/adr/). Application code is added in upcoming changes.
 
 ## Standards
 

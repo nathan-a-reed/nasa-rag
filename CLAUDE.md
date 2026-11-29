@@ -2,7 +2,7 @@
 
 ## Project
 
-Question answering over NASA documentation with Amazon Bedrock. The first version answers from a curated set of public NASA documents.
+Code review against NASA's published coding rules with Amazon Bedrock. The first version reviews C code against a curated set of public NASA documents and cites the rule behind each finding.
 
 | | |
 |---|---|
